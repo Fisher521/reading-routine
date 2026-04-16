@@ -1,0 +1,50 @@
+{
+  "name": "reading-routine",
+  "version": "0.1.0",
+  "description": "Daily reading backlog triage CLI — feeds Claude Code Routines, local cron, or manual review. Backend-agnostic: works with Burn, Raindrop, Readwise, Pocket CSV, or any JSON.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "reading-routine": "src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node src/index.mjs digest --input examples/backlog.sample.json"
+  },
+  "keywords": [
+    "reading-list",
+    "read-later",
+    "triage",
+    "digest",
+    "backlog",
+    "attention",
+    "claude-code",
+    "claude-code-routine",
+    "routine",
+    "mcp",
+    "bookmark",
+    "ai-reading",
+    "ai-agent",
+    "cli",
+    "daily-digest",
+    "knowledge-management",
+    "second-brain",
+    "pocket-alternative",
+    "raindrop",
+    "readwise"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fisher521/reading-routine.git"
+  },
+  "homepage": "https://github.com/Fisher521/reading-routine",
+  "bugs": {
+    "url": "https://github.com/Fisher521/reading-routine/issues"
+  },
+  "license": "MIT",
+  "author": "hawking520 (https://x.com/hawking520)",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

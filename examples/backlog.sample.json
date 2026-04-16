@@ -1,0 +1,63 @@
+[
+  {
+    "url": "https://www.anthropic.com/news/claude-code-routines",
+    "title": "Introducing Routines in Claude Code",
+    "saved_at": "2026-04-15T18:00:00Z",
+    "tags": ["claude-code", "anthropic"],
+    "word_count": 1200,
+    "snippet": "Routines let Claude Code run on a schedule or trigger, so your workflows happen even when your laptop is closed."
+  },
+  {
+    "url": "https://www.latent.space/p/one-year-of-mcp-with-david-soria",
+    "title": "One Year of MCP — with David Soria Parra",
+    "saved_at": "2026-04-10T09:12:00Z",
+    "tags": ["mcp", "podcast"],
+    "word_count": 8500,
+    "snippet": "A retrospective on the Model Context Protocol, one year in. What worked, what surprised the Anthropic team, and where MCP is going next."
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=47768133",
+    "title": "HN: Claude Code Routines (700 points)",
+    "saved_at": "2026-04-16T02:30:00Z",
+    "tags": ["hn"],
+    "word_count": 0,
+    "snippet": "401 comments. Mixed reception — excitement about cron-triggered agents, skepticism about cost and debuggability."
+  },
+  {
+    "url": "https://example.com/old-article-from-last-year",
+    "title": "A thing I saved 300 days ago and never opened",
+    "saved_at": "2025-06-20T10:00:00Z",
+    "tags": [],
+    "word_count": 1500
+  },
+  {
+    "url": "https://simonwillison.net/2026/Apr/10/context-pollution/",
+    "title": "Simon Willison: Why MCP context pollution was the #1 blocker",
+    "saved_at": "2026-04-11T14:00:00Z",
+    "tags": ["mcp", "simonw"],
+    "word_count": 2200,
+    "snippet": "Now that Claude handles tool namespacing well, there is no reason not to hook up dozens of MCPs. The old days are over."
+  },
+  {
+    "url": "https://github.com/RSSNext/Folo",
+    "title": "Folo — open source AI RSS reader with daily digest",
+    "saved_at": "2026-04-14T08:00:00Z",
+    "tags": ["rss", "ai"],
+    "word_count": 500
+  },
+  {
+    "url": "https://gitroom.com/blog/from-3k-stars-to-14k-in-3-months",
+    "title": "Postiz: From 3K to 14K stars in 3 months — what actually worked",
+    "saved_at": "2026-04-13T22:00:00Z",
+    "tags": ["indie", "distribution"],
+    "word_count": 4200,
+    "snippet": "Solo dev case study. 2-week changelog cadence beat any single launch. Reddit > Twitter before 1k stars."
+  },
+  {
+    "url": "https://example.com/generic-ai-news",
+    "title": "Generic AI news post, short, no tag",
+    "saved_at": "2026-04-15T12:00:00Z",
+    "tags": [],
+    "word_count": 300
+  }
+]
